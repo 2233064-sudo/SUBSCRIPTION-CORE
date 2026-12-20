@@ -2,7 +2,7 @@ import {
   isProviderEligible,
   type ProviderEvidence,
   type ProviderRequirements,
-} from "./provider-eligibility";
+} from "./provider-eligibility.ts";
 
 export interface ProviderSearchBackend {
   search(query: string): Promise<ProviderEvidence[]>;
