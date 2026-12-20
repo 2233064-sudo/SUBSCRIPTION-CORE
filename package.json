@@ -5,7 +5,8 @@
   "type": "module",
   "exports": {
     "./vpn/node-selection": "./src/vpn/node-selection.ts",
-    "./search/provider-eligibility": "./src/search/provider-eligibility.ts"
+    "./search/provider-eligibility": "./src/search/provider-eligibility.ts",
+    "./search/provider-search": "./src/search/provider-search.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
