@@ -3,6 +3,10 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "exports": {
+    "./vpn/node-selection": "./src/vpn/node-selection.ts",
+    "./search/provider-eligibility": "./src/search/provider-eligibility.ts"
+  },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.mjs"
